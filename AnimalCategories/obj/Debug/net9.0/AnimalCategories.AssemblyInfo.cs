@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AnimalCategories")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6c5a0865fdc2235d9b9573a6b7b3a05b7c9ae050")]
 [assembly: System.Reflection.AssemblyProductAttribute("AnimalCategories")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AnimalCategories")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
