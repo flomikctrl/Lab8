@@ -4,11 +4,9 @@ namespace AnimalCategories
 {
     public class Animal
     {
-        // Поля
         private string _name;
         private int _age;
 
-        // Свойства
         public string Name
         {
             get { return _name; }
@@ -27,7 +25,6 @@ namespace AnimalCategories
             set { _age = value; }
         }
 
-        // Конструктор (пункт 5: проверка на null)
         public Animal(string name, int age)
         {
             if (name == null)
@@ -38,7 +35,6 @@ namespace AnimalCategories
             Age = age;
         }
 
-        // Виртуальный метод GetInfo()
         public virtual string GetInfo()
         {
             return $"Имя: {Name}, Возраст: {Age} лет";

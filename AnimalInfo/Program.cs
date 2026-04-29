@@ -1,5 +1,5 @@
 ﻿using System;
-using AnimalCategories;  // Подключаем нашу библиотеку
+using AnimalCategories; 
 
 namespace AnimalInfo
 {
